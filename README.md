@@ -1,10 +1,43 @@
-# RippleFix AI
-Full-stack demo of cross-booking disruption recovery. Sample housewarming data only. Python Flask, SQLite and vanilla HTML/CSS/JS.
+# 🌊 RippleFix AI
+### Smart Event Recovery Workspace
 
-Run: `pip install -r requirements.txt` then `python app.py`. Open http://localhost:5000. On Replit import files and run python app.py.
+RippleFix AI is an intelligent event recovery platform designed to help users manage unexpected event disruptions and explore alternative recovery solutions with the help of an AI-powered assistant.
 
-Tests: `python -m unittest -v`.
+🔗 **Live Website:** https://ripplefix-ai.onrender.com/
 
-Demo: choose delay 3, turn RippleShield off and generate: shared photographer conflict. Turn on and generate: replacement or later slot. Later slot has a coverage gap; no actual vendor is booked. Save a proposal to persist it in SQLite.
+---
 
-Limitations: fixed scenario, heuristic alternatives rather than general optimization, sample cutoff and costs, no authentication or external integrations. Codex was not invoked; use Codex to review and reproduce the regression. Do not present sample events as personal experiences.
+## 🚀 Overview
+
+Unexpected disruptions can make event planning difficult. RippleFix AI provides a centralized workspace where users can manage events, explore recovery plans, and interact with Ripple Copilot for event-related assistance.
+
+## ✨ Key Features
+
+- 📅 **Event Management** – Create and manage event details.
+- 💾 **Saved Plans** – Keep track of recovery plans.
+- 🤖 **Ripple Copilot** – Get event recovery assistance through an interactive, rule-based AI assistant.
+- 🔄 **Recovery Workspace** – Explore solutions for unexpected event disruptions.
+- 💰 **Illustrative Pricing** – View example vendor prices in INR.
+
+## 🛠️ Technology
+
+- Python
+- Project dependencies listed in `requirements.txt`
+
+## 🎯 Project Vision
+
+To make event recovery simpler, smarter, and more organised by providing users with an accessible digital workspace for handling unexpected event challenges.
+
+## ⚠️ Disclaimer
+
+RippleFix AI currently operates in simulation mode. Vendor availability and prices are illustrative only. No real bookings or transactions are made.
+
+---
+
+## 🌐 Explore the Project
+
+**Live Demo:** https://ripplefix-ai.onrender.com/
+
+---
+
+*Built with innovation and AI to make event recovery easier.* 🚀
